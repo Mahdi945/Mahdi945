@@ -21,7 +21,7 @@
 
 - 📊 **Data Science master's student** at Hochschule Anhalt (Köthen, Germany), since April 2026
 - 💻 **Full-stack developer**: ERP systems and web apps for real companies with Angular, NestJS/Node.js and SQL/NoSQL databases
-- 🔭 Currently working on **TRX 2.0 at Trasenix**: helping to modernise a data platform for the German care-property market
+- 🔭 **Working student (Dev, Data & AI) at Trasenix GmbH** since September 2026, helping to modernise the TRX 2.0 data platform
 - 🧠 Latest ML work: **PAR Predictor**, an XGBoost nowcasting model that cuts the error from 35 % to ~8 % nRMSE
 - 🎯 Looking for a **working-student position (Werkstudent)** in software development, data science or IT
 - 🌍 Languages: Arabic (native), French (C1), English (B2–C1), German (B2, telc)
@@ -40,6 +40,10 @@
 ➡️ All projects, with screenshots: **[my portfolio](https://mahdibey-mahdis-projects-ccd0dc12.vercel.app/#projects)**
 
 ## 💼 Experience
+
+**Working Student · Software Development, Data & AI · Trasenix GmbH** *(Sep 2026 – Present)*
+- Help modernise TRX 2.0, a data platform for the German care-property market, into a modular, cloud-ready platform
+- Automated data collection, data-processing pipelines and AI-assisted features such as automated reporting
 
 **Full-Stack Developer · MSPro / Velosi** *(Aug 2025 – Mar 2026)*
 - Websites and web applications for client companies, across the whole stack
