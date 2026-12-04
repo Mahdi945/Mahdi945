@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  <a href="https://mahdibey-mahdis-projects-ccd0dc12.vercel.app"><img src="https://img.shields.io/badge/Portfolio-ff4f9a?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"></a>
+  <a href="https://mahdibey-portfolio.vercel.app"><img src="https://img.shields.io/badge/Portfolio-ff4f9a?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"></a>
   <a href="https://www.linkedin.com/in/mahdi-bey45/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
   <a href="https://www.xing.com/profile/Mahdi_Bey"><img src="https://img.shields.io/badge/Xing-006567?style=for-the-badge&logo=xing&logoColor=white" alt="Xing"></a>
   <a href="mailto:mahdibeyy@gmail.com"><img src="https://img.shields.io/badge/Email-ff7a50?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
@@ -37,7 +37,7 @@
 | **3awen** | Charity platform with online donations | Angular · Node.js · MongoDB · Stripe | [Live](https://3awen.vercel.app/accueil) · [Frontend](https://github.com/Mahdi945/Front_3awen) · [Backend](https://github.com/Mahdi945/back_3awen) |
 | **CNC Service** | Company website with admin backend | Angular · Node.js · MongoDB | [Live](https://projet-murex-delta.vercel.app/) · [Frontend](https://github.com/Mahdi945/CNC_Front) · [Backend](https://github.com/Mahdi945/CNC_Back) |
 
-➡️ All projects, with screenshots: **[my portfolio](https://mahdibey-mahdis-projects-ccd0dc12.vercel.app/#projects)**
+➡️ All projects, with screenshots: **[my portfolio](https://mahdibey-portfolio.vercel.app/#projects)**
 
 ## 💼 Experience
 
