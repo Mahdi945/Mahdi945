@@ -1,107 +1,100 @@
-
-<!-- GIF principal full-width, centré, statique -->
 <p align="center">
-  <img src="https://user-images.githubusercontent.com/74038190/212750672-2f3f2b50-c84f-4ed8-a60a-849ae69ff9df.gif" alt="Coding AI GIF" width="100%">
-</p>
-<!-- Titre principal centré et net, noir -->
-<h1 align="center" style="color:black; font-size:60px; margin-bottom:20px;">Hi 👋, I'm Mahdi Bey</h1>
-
-
-<!-- Typing animation sous le GIF, centrée -->
-<p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=32&pause=1000&color=00BFFF&width=800&lines=I'm+Full-Stack+Developer+%7C+Angular+Developer+%7C+Node.js+Developer" alt="Typing animation">
+  <img src="https://user-images.githubusercontent.com/74038190/212750672-2f3f2b50-c84f-4ed8-a60a-849ae69ff9df.gif" alt="Coding banner" width="100%">
 </p>
 
+<h1 align="center">Hi 👋, I'm Mehdi Bey</h1>
 
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=26&pause=1000&color=FF4F9A&center=true&vCenter=true&width=800&lines=Full-Stack+Developer+%7C+Angular+%26+NestJS;Data+Science+Master's+Student;Machine+Learning+%7C+Python+%7C+XGBoost" alt="Typing animation">
+</p>
 
----
-
-## 🎓 About Me
-<table>
-<tr>
-<td>
-
-💻 Motivated **Junior Software Developer** with a Bachelor in Information Technologies – specialization in **Information Systems Development**  
-💼 Experienced in **Web & Full-Stack development**, database design, and automation  
-🌐 Skilled in Angular, Symfony, MEAN, Node.js/NestJS, Python, MySQL, PostgreSQL, MongoDB  
-💬 Ask me about **ERP systems, web applications, and efficient software solutions**  
-📫 Contact me: [mahdi.beyy@gmail.com](mailto:mahdi.beyy@gmail.com)  
-📄 Portfolio: [Projects Website](https://mahdibey-mahdis-projects-ccd0dc12.vercel.app/)  
-⚡ Fun fact: I turn **coffee ☕ into code** and complex problems into elegant solutions 🚀  
-
-</td>
-<td>
-
-<!-- GIF à droite de About Me -->
-<img src="https://user-images.githubusercontent.com/74038190/212750996-938b257b-266c-45a7-9af7-655341c0f58b.gif" alt="GIF Dev Right" width="100%">
-
-</td>
-</tr>
-</table>
+<p align="center">
+  <a href="https://mahdibey-mahdis-projects-ccd0dc12.vercel.app"><img src="https://img.shields.io/badge/Portfolio-ff4f9a?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"></a>
+  <a href="https://www.linkedin.com/in/mahdi-bey45/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="https://www.xing.com/profile/Mahdi_Bey"><img src="https://img.shields.io/badge/Xing-006567?style=for-the-badge&logo=xing&logoColor=white" alt="Xing"></a>
+  <a href="mailto:mahdibeyy@gmail.com"><img src="https://img.shields.io/badge/Email-ff7a50?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
+</p>
 
 ---
 
-## 🛠️ Languages & Tools
-![Angular](https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+## 🎓 About me
 
----
+- 📊 **Data Science master's student** at Hochschule Anhalt (Köthen, Germany), since April 2026
+- 💻 **Full-stack developer**: ERP systems and web apps for real companies with Angular, NestJS/Node.js and SQL/NoSQL databases
+- 🔭 Currently working on **TRX 2.0 at Trasenix**: helping to modernise a data platform for the German care-property market
+- 🧠 Latest ML work: **PAR Predictor**, an XGBoost nowcasting model that cuts the error from 35 % to ~8 % nRMSE
+- 🎯 Looking for a **working-student position (Werkstudent)** in software development, data science or IT
+- 🌍 Languages: Arabic (native), French (C1), English (B2–C1), German (B2, telc)
+
+## 🚀 Featured projects
+
+| Project | What it is | Stack | Links |
+| --- | --- | --- | --- |
+| **PAR Predictor** | Master's project: ML nowcasting of photosynthetically active radiation for agrivoltaics (35 % → ~8 % nRMSE vs. McCree) | Python · XGBoost · scikit-learn · pvlib · Streamlit | [Live](https://parpredict.streamlit.app/) · [Code](https://github.com/Mahdi945/PAR_Prediction_Website) |
+| **Ziwena** | Personal AI agent on Google Gemini with long-term vector memory (RAG), calendar actions and voice I/O | Python · Gemini API · ChromaDB · Streamlit | [Code](https://github.com/Mahdi945/ziwena_agent) |
+| **Shipnology** | ERP for transport & logistics: shipments, analytics, documents, SSO | Angular · NestJS · PostgreSQL · Keycloak | [Live](https://velosi-front.vercel.app/) |
+| **Carbotrack** | ERP for gas stations with real-time updates (bachelor's final project) | Angular · Node.js · Express · MySQL · Socket.IO | [Frontend](https://github.com/Mahdi945/PFE_Frontend) · [Backend](https://github.com/Mahdi945/PFE_Backend) |
+| **3awen** | Charity platform with online donations | Angular · Node.js · MongoDB · Stripe | [Live](https://3awen.vercel.app/accueil) · [Frontend](https://github.com/Mahdi945/Front_3awen) · [Backend](https://github.com/Mahdi945/back_3awen) |
+| **CNC Service** | Company website with admin backend | Angular · Node.js · MongoDB | [Live](https://projet-murex-delta.vercel.app/) · [Frontend](https://github.com/Mahdi945/CNC_Front) · [Backend](https://github.com/Mahdi945/CNC_Back) |
+
+➡️ All projects, with screenshots: **[my portfolio](https://mahdibey-mahdis-projects-ccd0dc12.vercel.app/#projects)**
 
 ## 💼 Experience
-**Full-Stack Developer – MSPro** *(July 2025 - Present)*  
-- Web development for client companies (frontend & backend)  
-- Database design, server logic, and UI implementation  
 
-**Final Project Internship (PFE) – MSPro** *(Jan 2025 - Jun 2025)*  
-- Developed **ERP system for gas stations** with MEAN stack  
-- Responsible for requirements analysis, database design, and full implementation  
+**Full-Stack Developer · MSPro / Velosi** *(Aug 2025 – Mar 2026)*
+- Websites and web applications for client companies, across the whole stack
+- Built Shipnology, an ERP for transport & logistics (Angular, NestJS, PostgreSQL, Keycloak)
 
-**Advanced Internship – CNC Service, Tunis** *(Jan 2024 - Feb 2024)*  
-- Internal web app for company activity management  
-- CRUD database functions with modern web technologies  
+**Final-Year Internship · MSPro** *(Jan 2025 – Jun 2025)*
+- Carbotrack, a complete ERP for gas stations: requirements, database design, frontend and backend
 
-**Introductory Internship – SNCFT, Hammam-Lif** *(Jan 2023 - Feb 2023)*  
-- Observed IT infrastructure, supported hardware/network maintenance  
-- Created reports on systems and processes  
+**Advanced Internship · CNC Service, Tunis** *(Jan 2024 – Feb 2024)*
+- Internal web application with the MEAN stack (CRUD, testing, documentation)
 
----
+**Introductory Internship · SNCFT, Hammam-Lif** *(Jan 2023 – Feb 2023)*
+- IT infrastructure of the railway control centre, hardware and network maintenance
 
-## 🚀 Projects
-<table>
-<tr>
-<td>
+## 📜 Certificates
 
-- **Automated Parking System (IoT)** – Smart system for parking management with sensors  
-- **CNC Service Website (MEAN)** – Internal web app for company activities  
-- **Student Management System (PHP)** – Manage students and courses  
-- **E-Commerce Website (Symfony)** – Online sales platform  
-- **ERP Gas Station Management** – Complete ERP for inventory, sales, staff & reporting  
-- **ERP Transport & Logistics** – Optimize transport and logistics operations  
+- **Associate Data Scientist**, DataCamp (Jul 2026)
+- **telc Deutsch B2** (Aug 2025)
+- **Bachelor in Information Technology**, Information Systems Development, ISET Radès (2025)
 
-</td>
-<td>
+## 🛠️ Tech stack
 
-<!-- GIF à droite des projets -->
-<img src="https://user-images.githubusercontent.com/74038190/212749695-a6817c5a-a794-462b-afca-1b5ce7dd5e63.gif" alt="GIF Projects Right" width="100%">
+**Data & ML**
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![pandas](https://img.shields.io/badge/pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
+![XGBoost](https://img.shields.io/badge/XGBoost-1A73E8?style=for-the-badge)
+![Plotly](https://img.shields.io/badge/Plotly-3F4F75?style=for-the-badge&logo=plotly&logoColor=white)
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
+![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
 
-</td>
-</tr>
-</table>
+**Web**
+![Angular](https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white)
+![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=for-the-badge&logo=nestjs&logoColor=white)
+![Express](https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white)
+![Symfony](https://img.shields.io/badge/Symfony-000000?style=for-the-badge&logo=symfony&logoColor=white)
+![Keycloak](https://img.shields.io/badge/Keycloak-4D4D4D?style=for-the-badge&logo=keycloak&logoColor=white)
 
----
+**Databases & tools**
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
 
-## 🌐 Connect with me
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mahdi-bey)  
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Mahdi945)  
+## 📊 GitHub stats
 
----
-
-## 📊 GitHub Stats
-![Mahdi's GitHub stats](https://github-readme-stats.vercel.app/api?username=Mahdi945&show_icons=true&theme=radical)  
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Mahdi945&layout=compact&theme=radical)
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Mahdi945&theme=radical" alt="GitHub contribution summary" width="100%">
+</p>
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Mahdi945&theme=radical" alt="Repos per language" height="170">
+  <img src="https://streak-stats.demolab.com?user=Mahdi945&theme=radical&hide_border=true" alt="GitHub streak" height="170">
+</p>
