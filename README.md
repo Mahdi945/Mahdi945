@@ -36,10 +36,10 @@ Source code: **[Mahdi945/Mon_Site_Personnel](https://github.com/Mahdi945/Mon_Sit
 | Project | What it is | Stack | Links |
 | --- | --- | --- | --- |
 | **Portfolio** | This website: 6 languages with RTL, live GitHub analytics, ML case study, CV generator | Angular 18 · TypeScript · Python · Vercel | [Live](https://mahdibey-portfolio.vercel.app) · [Code](https://github.com/Mahdi945/Mon_Site_Personnel) |
-| **PAR Predictor** | Master's project: ML nowcasting of photosynthetically active radiation for agrivoltaics (35 % → ~8 % nRMSE vs. McCree) | Python · XGBoost · scikit-learn · pvlib · Streamlit | [Live](https://parpredict.streamlit.app/) · [Code](https://github.com/Mahdi945/PAR_Prediction_Website) |
-| **Ziwena** | Personal AI agent on Google Gemini with long-term vector memory (RAG), calendar actions and voice I/O | Python · Gemini API · ChromaDB · Streamlit | [Code](https://github.com/Mahdi945/ziwena_agent) |
 | **Shipnology** | ERP for transport & logistics: shipments, analytics, documents, SSO | Angular · NestJS · PostgreSQL · Keycloak | [Live](https://velosi-front.vercel.app/) |
 | **Carbotrack** | ERP for gas stations with real-time updates (bachelor's final project) | Angular · Node.js · Express · MySQL · Socket.IO | [Frontend](https://github.com/Mahdi945/PFE_Frontend) · [Backend](https://github.com/Mahdi945/PFE_Backend) |
+| **PAR Predictor** | Master's project: ML nowcasting of photosynthetically active radiation for agrivoltaics (35 % → ~8 % nRMSE vs. McCree) | Python · XGBoost · scikit-learn · pvlib · Streamlit | [Live](https://parpredict.streamlit.app/) · [Code](https://github.com/Mahdi945/PAR_Prediction_Website) |
+| **Ziwena** | Personal AI agent on Google Gemini with long-term vector memory (RAG), calendar actions and voice I/O | Python · Gemini API · ChromaDB · Streamlit | [Code](https://github.com/Mahdi945/ziwena_agent) |
 | **3awen** | Charity platform with online donations | Angular · Node.js · MongoDB · Stripe | [Live](https://3awen.vercel.app/accueil) · [Frontend](https://github.com/Mahdi945/Front_3awen) · [Backend](https://github.com/Mahdi945/back_3awen) |
 | **CNC Service** | Company website with admin backend | Angular · Node.js · MongoDB | [Live](https://projet-murex-delta.vercel.app/) · [Frontend](https://github.com/Mahdi945/CNC_Front) · [Backend](https://github.com/Mahdi945/CNC_Back) |
 
