@@ -1,7 +1,3 @@
-<p align="center">
-  <img src="https://user-images.githubusercontent.com/74038190/212750672-2f3f2b50-c84f-4ed8-a60a-849ae69ff9df.gif" alt="Coding banner" width="100%">
-</p>
-
 <h1 align="center">Hi 👋, I'm Mehdi Bey</h1>
 
 <p align="center">
@@ -51,6 +47,11 @@ Source code: **[Mahdi945/Mon_Site_Personnel](https://github.com/Mahdi945/Mon_Sit
 
 ## 💼 Experience
 
+**Working Student · Software Development, Data & AI** at Trasenix GmbH *(since Sep 2026)* · previously full-stack developer at MSPro / Velosi
+
+<details>
+<summary><b>Full experience</b> (click to expand)</summary>
+
 **Working Student · Software Development, Data & AI · Trasenix GmbH** *(Sep 2026 – Present)*
 - Help modernise TRX 2.0, a data platform for the German care-property market, into a modular, cloud-ready platform
 - Automated data collection, data-processing pipelines and AI-assisted features such as automated reporting
@@ -67,6 +68,8 @@ Source code: **[Mahdi945/Mon_Site_Personnel](https://github.com/Mahdi945/Mon_Sit
 
 **Introductory Internship · SNCFT, Hammam-Lif** *(Jan 2023 – Feb 2023)*
 - IT infrastructure of the railway control centre, hardware and network maintenance
+
+</details>
 
 ## 📜 Certificates
 
@@ -107,8 +110,4 @@ Source code: **[Mahdi945/Mon_Site_Personnel](https://github.com/Mahdi945/Mon_Sit
 
 <p align="center">
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Mahdi945&theme=radical" alt="GitHub contribution summary" width="100%">
-</p>
-<p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Mahdi945&theme=radical" alt="Repos per language" height="170">
-  <img src="https://streak-stats.demolab.com?user=Mahdi945&theme=radical&hide_border=true" alt="GitHub streak" height="170">
 </p>
