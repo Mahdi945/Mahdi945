@@ -23,7 +23,7 @@
 - 💻 **Full-stack developer**: ERP systems and web apps for real companies with Angular, NestJS/Node.js and SQL/NoSQL databases
 - 🔭 **Working student (Dev, Data & AI) at Trasenix GmbH** since September 2026, helping to modernise the TRX 2.0 data platform
 - 🧠 Latest ML work: **PAR Predictor**, an XGBoost nowcasting model that cuts the error from 35 % to ~8 % nRMSE
-- 🎯 Looking for a **working-student position (Werkstudent)** in software development, data science or IT
+- 🤝 Open to **freelance opportunities & projects** in software development, data science and AI
 - 🌍 Languages: Arabic (native), French (C1), English (B2–C1), German (B2, telc)
 
 ## 🚀 Featured projects
