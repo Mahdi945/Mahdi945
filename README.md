@@ -26,10 +26,20 @@
 - 🤝 Open to **freelance opportunities & projects** in software development, data science and AI
 - 🌍 Languages: Arabic (native), French (C1), English (B2–C1), German (B2, telc)
 
+## 🌐 My portfolio
+
+<a href="https://mahdibey-portfolio.vercel.app"><img src="https://raw.githubusercontent.com/Mahdi945/Mon_Site_Personnel/main/docs/screenshots/hero-dark.webp" alt="Screenshot of my portfolio website" width="100%"></a>
+
+**[mahdibey-portfolio.vercel.app](https://mahdibey-portfolio.vercel.app)**: a single-page Angular 18 app in 6 languages (including Arabic right-to-left),
+light and dark mode, live GitHub analytics, a machine-learning case study and a CV generated in 6 languages from the same texts.
+Built with a strict Content-Security-Policy, multilingual SEO and accessibility in mind.
+Source code: **[Mahdi945/Mon_Site_Personnel](https://github.com/Mahdi945/Mon_Site_Personnel)**
+
 ## 🚀 Featured projects
 
 | Project | What it is | Stack | Links |
 | --- | --- | --- | --- |
+| **Portfolio** | This website: 6 languages with RTL, live GitHub analytics, ML case study, CV generator | Angular 18 · TypeScript · Python · Vercel | [Live](https://mahdibey-portfolio.vercel.app) · [Code](https://github.com/Mahdi945/Mon_Site_Personnel) |
 | **PAR Predictor** | Master's project: ML nowcasting of photosynthetically active radiation for agrivoltaics (35 % → ~8 % nRMSE vs. McCree) | Python · XGBoost · scikit-learn · pvlib · Streamlit | [Live](https://parpredict.streamlit.app/) · [Code](https://github.com/Mahdi945/PAR_Prediction_Website) |
 | **Ziwena** | Personal AI agent on Google Gemini with long-term vector memory (RAG), calendar actions and voice I/O | Python · Gemini API · ChromaDB · Streamlit | [Code](https://github.com/Mahdi945/ziwena_agent) |
 | **Shipnology** | ERP for transport & logistics: shipments, analytics, documents, SSO | Angular · NestJS · PostgreSQL · Keycloak | [Live](https://velosi-front.vercel.app/) |
